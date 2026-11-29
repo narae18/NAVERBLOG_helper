@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>네이버 블로그 정보 수집 도우미 - 설정</title>
+<style>
+  body { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; max-width: 560px; margin: 32px auto; padding: 0 16px; color: #1c1c1e; }
+  h1 { font-size: 18px; margin-bottom: 4px; }
+  p.desc { color: #666; font-size: 13px; margin-top: 0; }
+  fieldset { border: 1px solid #e2e2e2; border-radius: 10px; padding: 14px 16px; margin: 16px 0; }
+  legend { font-weight: 600; font-size: 13px; padding: 0 4px; }
+  label.opt { display: flex; align-items: center; gap: 8px; padding: 6px 0; font-size: 14px; }
+  input[type="text"], input[type="password"] { width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid #d0d0d0; border-radius: 8px; font-size: 14px; margin-top: 6px; }
+  .row { margin-bottom: 12px; }
+  button { background: #03c75a; color: white; border: none; border-radius: 8px; padding: 9px 18px; font-size: 14px; cursor: pointer; }
+  button:hover { opacity: 0.9; }
+  .status { font-size: 13px; margin-left: 10px; color: #03863b; }
+  .hint { font-size: 12px; color: #888; margin-top: 4px; line-height: 1.5; }
+  a { color: #03863b; }
+  button.secondary { background: #555; }
+  .warn { color: #b45309; }
+</style>
+</head>
+<body>
+  <h1>AI 프로바이더 설정</h1>
+  <p class="desc">AI·지도 API 키는 이 브라우저(chrome.storage.local)에 저장됩니다. 실제 조회 시 선택한 AI 제공자나 카카오 API로 요청이 전송됩니다. <a href="https://github.com/narae18/naver-blog-info-helper/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">데이터 처리 안내</a></p>
+
+  <fieldset>
+    <legend>사용할 AI</legend>
+    <label class="opt"><input type="radio" name="provider" value="gemini" /> Google Gemini <span class="hint">(추천 · 무료 티어 존재, Google AI Studio에서 키 발급)</span></label>
+    <label class="opt"><input type="radio" name="provider" value="clova" /> Naver Clova Studio <span class="hint">(Naver Cloud Platform 콘솔에서 발급)</span></label>
+    <label class="opt"><input type="radio" name="provider" value="openai" /> OpenAI</label>
+    <label class="opt"><input type="radio" name="provider" value="anthropic" /> Anthropic Claude</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>API 키</legend>
+    <div class="row">
+      <label for="key">선택한 AI의 API 키</label>
+      <input type="password" id="key" placeholder="API 키를 붙여넣으세요" />
+    </div>
+    <div class="hint" id="providerHint"></div>
+  </fieldset>
+
+  <button id="save">저장</button>
+  <span class="status" id="status"></span>
+
+  <fieldset>
+    <legend>주변 관광지 경로 조회 (선택)</legend>
+    <p class="hint"><a href="https://developers.kakao.com/" target="_blank" rel="noopener noreferrer">카카오디벨로퍼스</a>에서 앱을 만들고 REST API 키를 입력하면 숙소 주변 관광지와 도보·차량 예상 시간을 조회합니다. 키는 이 브라우저에만 저장됩니다.</p>
+    <div class="row">
+      <label for="kakaoRestApiKey">카카오 REST API 키</label>
+      <input type="password" id="kakaoRestApiKey" placeholder="카카오 REST API 키를 붙여넣으세요" />
+    </div>
+    <p class="hint">앱에서 카카오맵 로컬 API와 카카오내비 길찾기 API 사용 설정이 필요합니다. 무료 쿼터는 계정·앱별 조건을 확인하세요.</p>
+    <button id="saveKakaoKey" class="secondary" type="button">카카오 키 저장</button>
+    <span class="status" id="kakaoKeyStatus"></span>
+  </fieldset>
+
+  <script src="lib/sources.js"></script>
+  <script src="lib/analyze.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

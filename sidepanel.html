@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>네이버 블로그 정보 수집 도우미</title>
+<link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>네이버 블로그 정보 수집 도우미</h1>
+    <button id="openOptions" title="AI 설정">⚙</button>
+  </header>
+
+  <nav id="categoryNav" aria-label="정보 유형">
+    <button class="categoryTab active" data-category="restaurant">맛집정보</button>
+    <button class="categoryTab" data-category="lodging">숙소정보</button>
+    <button class="categoryTab" data-category="event">행사정보</button>
+  </nav>
+
+  <section id="searchForm">
+    <div class="field">
+      <label for="query" id="queryLabel">업체명 *</label>
+      <input type="text" id="query" placeholder="예: 정든다락" />
+    </div>
+    <div class="field">
+      <label for="region">지역/동네 (선택, 같은 이름 식당 방지)</label>
+      <input type="text" id="region" placeholder="예: 서울 중구 시청" />
+    </div>
+    <div class="field">
+      <label for="instagram">인스타그램 계정 (선택, 정확도 향상)</label>
+      <input type="text" id="instagram" placeholder="예: @account 또는 URL" />
+    </div>
+    <button id="searchBtn">검색 및 정보 수집</button>
+    <p class="statusLine" id="statusLine"></p>
+  </section>
+
+  <section id="sourcesSection" class="hidden">
+    <button id="toggleSources" class="linklike">참고한 출처 보기</button>
+    <ul id="sourceList"></ul>
+  </section>
+
+  <section id="resultsSection" class="hidden">
+    <div class="resultsHeader">
+      <label class="switch">
+        <input type="checkbox" id="emojiToggle" />
+        이모지 포함
+      </label>
+      <button id="selectAll" class="linklike">전체 선택</button>
+      <button id="selectNone" class="linklike">전체 해제</button>
+    </div>
+    <div id="fieldsList"></div>
+    <button id="copyBtn">선택한 항목 복사하기</button>
+    <button id="copyTableBtn" class="secondaryCopyBtn">선택한 항목 표로 복사하기</button>
+    <p class="statusLine" id="copyStatus"></p>
+  </section>
+
+  <p id="emptyHint">업체명을 입력하고 "검색 및 정보 수집"을 눌러주세요.<br />처음 사용한다면 오른쪽 위 ⚙에서 AI API 키를 먼저 설정해주세요.</p>
+
+  <script src="lib/fields.js"></script>
+  <script src="lib/sources.js"></script>
+  <script src="lib/extract.js"></script>
+  <script src="lib/format.js"></script>
+  <script src="lib/kakao.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
