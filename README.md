@@ -45,7 +45,8 @@
 블로그 편집 화면 옆 사이드 패널에서 맛집 이름과 선택 지역을 입력합니다. **검색 및 정보 수집**을 누르면 주소와 교통, 영업시간 등 결과가 항목별로 표시됩니다. 필요한 결과만 선택해 글에 활용할 수 있습니다.
 
 <p align="center">
-  <img src="docs/screenshots/restaurant.png" alt="네이버 블로그 편집기와 맛집정보 수집 도우미 사이드 패널" width="100%" />
+<img width="400" height="225" alt="네이버블로그헬퍼_맛집정보" src="https://github.com/user-attachments/assets/460b3c04-1db8-4d67-b614-7fa7b9e8c4e1" />
+
 </p>
 <p align="center"><sub>맛집 이름과 지역을 넣고 수집한 뒤, 주소·교통 등 원하는 항목을 확인하는 화면</sub></p>
 
@@ -58,7 +59,9 @@
 숙소명과 지역으로 검색하면 예약 링크, 평점·후기 수, 체크인·체크아웃, 객실별 가격대와 서비스처럼 리뷰에 필요한 정보를 모읍니다. 카카오 API 키를 설정하면 숙소 주변 관광지와 **도보·차량 예상 시간**도 추가로 조회할 수 있습니다.
 
 <p align="center">
-  <img src="docs/screenshots/lodging.png" alt="숙소정보 탭에서 숙소 이름과 지역을 입력하고 수집하는 화면" width="100%" />
+
+<img width="400" height="225" alt="소노캄" src="https://github.com/user-attachments/assets/9bcee32e-5126-45ca-bc47-826c8da9d0f4" />
+
 </p>
 <p align="center"><sub>숙소정보 탭에서 숙소를 검색하고, 결과와 참고 출처를 확인하는 흐름</sub></p>
 
@@ -73,7 +76,9 @@
 행사명과 지역을 입력해 축제·전시·프로그램 정보를 수집합니다. 방문 전에 필요한 일정, 입장료, 사전 신청, 현장 접수와 웨이팅 정보를 한 번에 검토할 수 있습니다.
 
 <p align="center">
-  <img src="docs/screenshots/event.png" alt="행사정보 탭에서 행사 기간, 장소, 프로그램을 확인하는 화면" width="100%" />
+
+<img width="400" height="225" alt="머드축제" src="https://github.com/user-attachments/assets/5887a21d-2584-43bc-8075-918fc5db3617" />
+
 </p>
 <p align="center"><sub>행사정보 탭의 수집 결과를 블로그 글에 옮기기 전 확인하는 모습</sub></p>
 
